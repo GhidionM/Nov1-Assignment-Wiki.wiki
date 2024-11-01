@@ -1,1 +1,1 @@
-This Project is licensed under the [MIT License](https://opensource.org/licenses/MIT)
+This Project is licensed under the [MITLicense](MITLicense)
